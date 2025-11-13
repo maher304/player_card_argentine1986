@@ -1,0 +1,98 @@
+/* ----- GLOBAL ----- */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #74ACDF 0%, #FFFFFF 100%);
+  color: #1A1A1A;
+  margin: 0;
+  padding: 20px;
+}
+
+/* ----- TITLE ----- */
+.title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #FDB913; /* Gold sun */
+  text-shadow: 0 0 8px rgba(253,185,19,0.4);
+  margin-bottom: 25px;
+}
+
+/* ----- TEAM STATS CARD ----- */
+.team-stats {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  border-radius: 14px;
+  max-width: 420px;
+  margin: 0 auto 30px;
+  border: 2px solid #C0C0C0; /* Silver border */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ----- LABEL / SELECT ----- */
+.options-label {
+  display: block;
+  text-align: center;
+  color: #1A1A1A;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+select {
+  display: block;
+  margin: 0 auto 30px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 2px solid #74ACDF;
+  background: #FFFFFF;
+  font-size: 1rem;
+  color: #1A1A1A;
+  transition: 0.3s;
+}
+
+select:hover {
+  border-color: #FDB913;
+  box-shadow: 0px 0px 6px rgba(253,185,19,0.4);
+}
+
+/* ----- PLAYER CARDS GRID ----- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  padding: 10px;
+}
+
+/* ----- PLAYER CARD ----- */
+.player-card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 18px;
+  border: 2px solid #C0C0C0; /* Silver border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.player-card:hover {
+  transform: translateY(-6px);
+  border-color: #FDB913; /* Gold accent */
+  box-shadow: 0 6px 16px rgba(253,185,19,0.3);
+}
+
+/* Player Name */
+.player-card h2 {
+  color: #74ACDF; /* Sky blue */
+  margin-top: 0;
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-shadow: 0 0 4px rgba(116,172,223,0.3);
+}
+
+/* ----- FOOTER ----- */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #1A1A1A;
+  font-weight: 500;
+  opacity: 0.7;
+}

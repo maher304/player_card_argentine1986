@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Argentina 1986 - Team Cards</title>
+  <link rel="stylesheet" href="styleplayercard.css" />
+</head>
+<body>
+
+  <h1 class="title">Argentina - World Cup 1986</h1>
+
+  <main>
+    <div class="team-stats">
+      <p><strong>Team:</strong> <span id="team"></span></p>
+      <p><strong>Sport:</strong> <span id="sport"></span></p>
+      <p><strong>Year:</strong> <span id="year"></span></p>
+      <p><strong>Head Coach:</strong> <span id="head-coach"></span></p>
+    </div>
+
+    <label for="players" class="options-label">Filter Players:</label>
+    <select id="players">
+      <option value="all">All</option>
+      <option value="nickname">Nicknames</option>
+      <option value="forward">Forwards</option>
+      <option value="midfielder">Midfielders</option>
+      <option value="defender">Defenders</option>
+      <option value="goalkeeper">Goalkeepers</option>
+    </select>
+
+    <div class="cards" id="player-cards"></div>
+  </main>
+
+  <footer>&copy; 2025 | Football Cards Project</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
